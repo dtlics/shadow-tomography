@@ -12,6 +12,20 @@ e6e1fd1b64da49b616e507aa223f2ee6c670415d5fce88c2ab62c9574d864e6f
 
 The digest identifies the submitted archive. A new tarball made from the same files can have a different digest.
 
+## Checked revision
+
+The [21 December 2026 proof revision](https://github.com/dtlics/shadow-tomography/tree/78752dcd43ae2c21dcc3f9626cd3d245d677608c) built with Lean 4.35.0 and the pinned dependencies. Both [main statements](../MainTheorems.lean) passed, along with all 332 checks in the [paper index](../Paper.lean). Some declarations occur in more than one place in the index.
+
+| Check | Result |
+| --- | --- |
+| Distinct indexed declarations | 303 |
+| Project declarations inspected, including generated constants | 77,397 |
+| Unexpected axioms | 0 |
+| Modules replayed against their imports | 989 of 989 |
+| Build errors | 0 |
+
+The module count includes the aggregate import `WUP.lean`. The build emitted nonfatal warnings, including suggestions about Lean’s module system, unused arguments and deprecated names. The replayed object files were checked against the final build by SHA-256.
+
 ## Reproduce the checks
 
 Start from the repository root with [elan](https://lean-lang.org/install/) available. [The toolchain](../lean-toolchain) pins Lean 4.35.0. The [Lake manifest](../lake-manifest.json) pins the dependency graph, including [Physlib](https://github.com/leanprover-community/physlib/tree/20806447fa2826cefef52789ddff124ecf618c98) and [Mathlib](https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679).
