@@ -1,0 +1,12 @@
+name = "ShadowTomography"
+version = "0.1.0"
+defaultTargets = ["WUP"]
+
+[[require]]
+name = "Physlib"
+git = "https://github.com/leanprover-community/physlib.git"
+rev = "20806447fa2826cefef52789ddff124ecf618c98"
+
+[[lean_lib]]
+name = "WUP"
+moreLeanArgs = ["-j1", "-s", "16384"]

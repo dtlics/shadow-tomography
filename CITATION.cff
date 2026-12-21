@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the paper when using this Lean formalization."
+title: "The One and the Many: Polynomial-Time Shadow Tomography"
+type: software
+authors:
+  - given-names: Dantong
+    family-names: Li
+repository-code: "https://github.com/dtlics/shadow-tomography"
+preferred-citation:
+  type: unpublished
+  title: "The One and the Many: Polynomial-Time Shadow Tomography"
+  authors:
+    - given-names: Dantong
+      family-names: Li
+  year: 2026
+  notes: "arXiv submission"
