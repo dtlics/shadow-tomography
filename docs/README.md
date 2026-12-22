@@ -29,7 +29,7 @@ The source tree is organized by topic. For example, the proof of [I.1](bounds.md
 
 ## Interpreting a verification claim
 
-Lean checks the propositions, definitions and proofs in this repository. The correspondence between a mathematical assertion in the manuscript and a Lean declaration is a separate reading of those statements. Some bounds follow by specializing a stronger result or combining several declarations. Earlier proof variants and additional results are retained in the library. The names and section numbers in historical comments can differ from those in the arXiv submission.
+Lean checks the propositions, definitions and proofs in this repository. The correspondence between a mathematical assertion in the manuscript and a Lean declaration is a separate reading of those statements. Some bounds follow by specializing a stronger result or combining several declarations. Earlier proof variants and additional results are retained in the library. The names and section numbers in historical comments can differ from those in [arXiv:2612.32995v1](https://arxiv.org/abs/2612.32995v1).
 
 The work bounds count mathematical operations in the stated access models. They include finite bit operations and quantum gates where the paper charges both. They presuppose the specified representations of known inputs and the stated efficient circuit evaluators. The project does not extract a stand-alone implementation for a particular quantum computer. Comparisons that rely on prior literature retain those hypotheses.
 

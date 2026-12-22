@@ -1,0 +1,9 @@
+Shadow Tomography
+Copyright 2026 Dantong Li
+
+This Lean formalization of The One and the Many: Polynomial-Time Shadow
+Tomography is distributed under the Apache License, Version 2.0.
+
+The dependencies listed in lake-manifest.json are distributed separately
+under their respective licenses. The paper is available under CC BY 4.0 at
+https://arxiv.org/abs/2612.32995v1.

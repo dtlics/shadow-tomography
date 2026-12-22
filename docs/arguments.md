@@ -2,7 +2,7 @@
 
 [All results](Results.md) · [Lean index](../Paper.lean) · [Proof guide](README.md)
 
-These six entries collect supporting arguments in the submitted manuscript that have no separate theorem number.
+These six entries collect supporting arguments in [arXiv:2612.32995v1](https://arxiv.org/abs/2612.32995v1) that have no separate theorem number.
 
 [Probe compression](#probe-compression) · [Noisy averages](#noisy-averages) · [Trial gradients](#trial-gradients) · [Qubit pools](#qubit-pools) · [Pool algorithms](#pool-algorithms) · [Coherent access](#coherent-access)
 

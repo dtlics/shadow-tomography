@@ -1,6 +1,8 @@
 # The One and the Many
 
-**Polynomial-Time Shadow Tomography** · Dantong Li · Lean 4.35.0
+**Polynomial-Time Shadow Tomography** · Dantong Li · [arXiv:2612.32995v1](https://arxiv.org/abs/2612.32995v1)
+
+[Paper PDF](https://arxiv.org/pdf/2612.32995v1) · [Lean release v1.0.0](https://github.com/dtlics/shadow-tomography/releases/tag/v1.0.0) · [Offline proof guide](https://github.com/dtlics/shadow-tomography/releases/download/v1.0.0/Shadow-Tomography-v1.0.0.html) · [Verification logs](https://github.com/dtlics/shadow-tomography/releases/download/v1.0.0/Shadow-Tomography-v1.0.0-evidence.zip)
 
 How many copies of an unknown quantum state are needed to estimate the means of a list of observables? This Lean formalization covers the paper’s polynomial-time algorithms for Pauli strings and for observables supplied by circuits, together with the underlying measurement bounds, lower bounds and applications to gradients.
 
@@ -20,7 +22,7 @@ The Pauli protocol uses at most $2n$ live qubits, including its workspace. The f
 
 ## Reading the proofs
 
-The [numbered index](docs/Results.md) follows the arXiv submission. Each entry links to the Lean source and explains any specialization, additional hypotheses or difference in construction. The [Lean index](Paper.lean) lets you jump to declarations from an editor.
+The [numbered index](docs/Results.md) links 32 numbered results, Definition H.4, four tables and six further arguments to the corresponding pages of [arXiv:2612.32995v1](https://arxiv.org/abs/2612.32995v1). Each entry links to the Lean source and explains any specialization, additional hypotheses or difference in construction. The [Lean index](Paper.lean) lets you jump to declarations from an editor.
 
 | Topic | Guide |
 | --- | --- |
@@ -30,12 +32,18 @@ The [numbered index](docs/Results.md) follows the arXiv submission. Each entry l
 | Adaptive lower bounds and fermionic uncertainty | [Appendices I and K](docs/bounds.md) |
 | Sample comparisons and applications to gradients | [Tables 1–4](docs/tables.md) and [further arguments](docs/arguments.md) |
 
+## Verification at a glance
+
+The Lean 4.35.0 build passed all 332 checks in the paper index, covering 303 distinct declarations. The [verification record](docs/verification.md) reports a kernel replay of all 989 project modules and an axiom check of 77,397 project declarations. Only `propext`, `Classical.choice` and `Quot.sound` are permitted.
+
+Lean verifies the formal statements. For the mathematical correspondence, see the [guide to the models and hypotheses](docs/README.md) and the [scope of verification](docs/verification.md#scope).
+
 ## Build
 
 Install [Lean with elan](https://lean-lang.org/install/). The repository pins Lean 4.35.0 and the exact dependency revisions.
 
 ```sh
-git clone https://github.com/dtlics/shadow-tomography.git
+git clone --branch v1.0.0 https://github.com/dtlics/shadow-tomography.git
 cd shadow-tomography
 lake exe cache get
 lake build
@@ -60,3 +68,11 @@ import WUP
 ```
 
 The namespace `WUP` comes from an earlier title of the manuscript. The library uses [Mathlib](https://github.com/leanprover-community/mathlib4) and [QuantumInfo from Physlib](https://github.com/leanprover-community/physlib).
+
+## Citation and license
+
+Dantong Li. *The One and the Many: Polynomial-Time Shadow Tomography*. [arXiv:2612.32995v1](https://arxiv.org/abs/2612.32995v1), December 2026. When citing these proofs, include the [software release](https://github.com/dtlics/shadow-tomography/releases/tag/v1.0.0).
+
+[BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Release history](CHANGELOG.md)
+
+The code is licensed under [Apache-2.0](LICENSE). The paper is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [NOTICE](NOTICE) for attribution.

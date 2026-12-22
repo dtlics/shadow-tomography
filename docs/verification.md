@@ -4,13 +4,17 @@
 
 ## Which paper is indexed?
 
-This library accompanies Dantong Li’s *The One and the Many: Polynomial-Time Shadow Tomography*. The index follows the 73-page arXiv submission from December 2026. Its source archive has SHA-256 digest
+This library accompanies Dantong Li’s *The One and the Many: Polynomial-Time Shadow Tomography*, [arXiv:2612.32995v1](https://arxiv.org/abs/2612.32995v1). All page references in the [index](Results.md) refer to the [73-page PDF](https://arxiv.org/pdf/2612.32995v1).
 
-```text
-e6e1fd1b64da49b616e507aa223f2ee6c670415d5fce88c2ab62c9574d864e6f
-```
+The arXiv source download and the original submitted archive have 46 files in common. Their SHA-256 digests agree for every shared file, including every TeX source. The submitted archive contains `main.bbl` and the arXiv download contains `00README.json` in its place. The extracted text agrees page by page after removing whitespace and the arXiv stamp on page 1.
 
-The digest identifies the submitted archive. A new tarball made from the same files can have a different digest.
+| File | SHA-256 |
+| --- | --- |
+| [arXiv v1 source](https://arxiv.org/src/2612.32995v1) | `f400256829cabe4ab99e91d5933cb031b2f3f8fada740ea96175fc999981ca83` |
+| [arXiv v1 PDF](https://arxiv.org/pdf/2612.32995v1) | `fa2695e94ff84bf03c2a05ca35ab2918af8ac5969068bf2b462ada7ff7cedfab` |
+| Original submitted source archive | `e6e1fd1b64da49b616e507aa223f2ee6c670415d5fce88c2ab62c9574d864e6f` |
+
+The file hashes identify the downloads checked on 22 December 2026. Repackaging or regenerating a file can change its digest.
 
 ## Checked revision
 
@@ -25,6 +29,16 @@ The [21 December 2026 proof revision](https://github.com/dtlics/shadow-tomograph
 | Build errors | 0 |
 
 The module count includes the aggregate import `WUP.lean`. The build emitted nonfatal warnings, including suggestions about Lean’s module system, unused arguments and deprecated names. The replayed object files were checked against the final build by SHA-256.
+
+## Release v1.0.0
+
+The [release](https://github.com/dtlics/shadow-tomography/releases/tag/v1.0.0) uses exactly the Lean sources, verification scripts, toolchain and dependency pins of the checked revision. The only change to the Lake configuration is the package version. On 22 December 2026 a separate cluster workspace used the existing build cache to run `lake build` and `lake env python3 scripts/verify.py` again. All 989 compiled module digests matched the objects replayed on 21 December.
+
+The [evidence archive](https://github.com/dtlics/shadow-tomography/releases/download/v1.0.0/Shadow-Tomography-v1.0.0-evidence.zip) contains the build and check logs, the replay record, the list of source hashes and the paper-to-Lean index. To verify the release downloads, save the three artifacts and [SHA256SUMS](https://github.com/dtlics/shadow-tomography/releases/download/v1.0.0/SHA256SUMS) in the same directory. Then run the following command.
+
+```sh
+sha256sum -c SHA256SUMS
+```
 
 ## Reproduce the checks
 

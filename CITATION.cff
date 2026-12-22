@@ -1,16 +1,33 @@
 cff-version: 1.2.0
-message: "Please cite the paper when using this Lean formalization."
-title: "The One and the Many: Polynomial-Time Shadow Tomography"
+message: "Please cite the paper and identify the release of the Lean formalization you used."
+title: "The One and the Many: Polynomial-Time Shadow Tomography (Lean formalization)"
 type: software
+version: "1.0.0"
+date-released: "2026-12-22"
 authors:
-  - given-names: Dantong
-    family-names: Li
+  - family-names: Li
+    given-names: Dantong
+    affiliation: "Department of Computer Science, Yale University"
+license: Apache-2.0
 repository-code: "https://github.com/dtlics/shadow-tomography"
+url: "https://github.com/dtlics/shadow-tomography/releases/tag/v1.0.0"
+keywords:
+  - shadow tomography
+  - quantum algorithms
+  - formal verification
+  - Lean 4
 preferred-citation:
-  type: unpublished
+  type: article
   title: "The One and the Many: Polynomial-Time Shadow Tomography"
   authors:
-    - given-names: Dantong
-      family-names: Li
+    - family-names: Li
+      given-names: Dantong
   year: 2026
-  notes: "arXiv submission"
+  month: 12
+  journal: arXiv
+  doi: "10.48550/arXiv.2612.32995"
+  url: "https://arxiv.org/abs/2612.32995v1"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.32995v1"
+      description: "Version of the manuscript indexed by this release"
